@@ -285,3 +285,4 @@ Ready to share your chess engine online? Detailed step-by-step instructions for 
 ---
 
 *Licensed under the [MIT License](https://opensource.org/licenses/MIT).*
+Built with the help of Antigravity (Google)
